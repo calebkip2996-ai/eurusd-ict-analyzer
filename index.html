@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EURUSD ICT Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div>
+    <h1>EURUSD</h1>
+    <p>ICT MARKET ANALYZER</p>
+  </div>
+
+  <div class="status">
+    <span></span> MARKET OFFLINE
+  </div>
+</header>
+
+<main>
+
+  <section class="price">
+    <small>EUR / USD</small>
+    <h2 id="price">--</h2>
+    <p id="priceStatus">Waiting for market data</p>
+  </section>
+
+  <section class="timeframes">
+    <button>5M</button>
+    <button class="active">15M</button>
+    <button>1H</button>
+    <button>4H</button>
+  </section>
+
+  <section class="chart">
+    <div>
+      <h3>EURUSD 15M</h3>
+      <p>Waiting for real EURUSD candles...</p>
+    </div>
+  </section>
+
+  <section class="analysis">
+
+    <div class="heading">
+      <h2>ICT ANALYSIS</h2>
+      <strong>WAIT</strong>
+    </div>
+
+    <div class="signal">
+      <small>SIGNAL</small>
+      <h2>WAIT</h2>
+      <p>SETUP SCORE: <b>0/10</b></p>
+    </div>
+
+    <div class="conditions">
+
+      <div>
+        <span>LIQUIDITY</span>
+        <b>Not confirmed</b>
+      </div>
+
+      <div>
+        <span>MSS</span>
+        <b>Not confirmed</b>
+      </div>
+
+      <div>
+        <span>DISPLACEMENT</span>
+        <b>Not confirmed</b>
+      </div>
+
+      <div>
+        <span>FVG</span>
+        <b>Not confirmed</b>
+      </div>
+
+      <div>
+        <span>PREMIUM / DISCOUNT</span>
+        <b>Undetermined</b>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="entry">
+
+    <h2>ICT ENTRY MODEL</h2>
+
+    <div class="entry-grid">
+
+      <div>
+        <small>ENTRY</small>
+        <b>--</b>
+      </div>
+
+      <div>
+        <small>STOP LOSS</small>
+        <b>--</b>
+      </div>
+
+      <div>
+        <small>TP1</small>
+        <b>--</b>
+      </div>
+
+      <div>
+        <small>TP2</small>
+        <b>--</b>
+      </div>
+
+    </div>
+
+    <div class="rr">
+      <small>RISK / REWARD</small>
+      <b>--</b>
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  Educational ICT analysis only — not financial advice.
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
