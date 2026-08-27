@@ -1,0 +1,242 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f3f2ed;
+  color: #172238;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  background: #182238;
+  color: white;
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+header p {
+  font-size: 10px;
+  letter-spacing: 3px;
+  opacity: .65;
+  margin-top: 4px;
+}
+
+.status {
+  font-size: 10px;
+}
+
+.status span {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #777;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+main {
+  width: 100%;
+  max-width: 900px;
+  margin: auto;
+  padding: 16px;
+}
+
+section {
+  margin-bottom: 16px;
+}
+
+.price,
+.analysis,
+.entry {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+}
+
+.price small,
+.entry small,
+.conditions span {
+  color: #8b929d;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.price h2 {
+  font-size: 38px;
+  margin: 8px 0;
+}
+
+.price p {
+  color: #8b929d;
+  font-size: 13px;
+}
+
+.timeframes {
+  display: flex;
+  gap: 8px;
+}
+
+.timeframes button {
+  flex: 1;
+  border: none;
+  border-radius: 12px;
+  padding: 13px 5px;
+  background: #e3e2dc;
+  color: #30394a;
+  font-weight: bold;
+}
+
+.timeframes button.active {
+  background: #202c45;
+  color: white;
+}
+
+.chart {
+  height: 320px;
+  background: #202b43;
+  color: white;
+  border-radius: 18px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background-image:
+    linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px);
+
+  background-size: 45px 45px;
+}
+
+.chart h3 {
+  margin-bottom: 10px;
+}
+
+.chart p {
+  color: #aeb6c4;
+  font-size: 13px;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.heading h2,
+.entry h2 {
+  font-size: 17px;
+}
+
+.heading strong {
+  background: #ecece6;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.signal {
+  background: #202b43;
+  color: white;
+  border-radius: 15px;
+  padding: 22px;
+  margin-bottom: 10px;
+}
+
+.signal small {
+  color: #aeb6c4;
+  letter-spacing: 2px;
+}
+
+.signal h2 {
+  font-size: 30px;
+  margin: 8px 0;
+}
+
+.signal p {
+  color: #aeb6c4;
+  font-size: 12px;
+}
+
+.conditions div {
+  display: flex;
+  justify-content: space-between;
+  padding: 17px 0;
+  border-bottom: 1px solid #eeeeea;
+}
+
+.conditions b {
+  font-size: 13px;
+}
+
+.entry {
+  background: #202b43;
+  color: white;
+}
+
+.entry h2 {
+  color: #aeb6c4;
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+
+.entry-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.entry-grid b {
+  display: block;
+  margin-top: 8px;
+  font-size: 17px;
+}
+
+.rr {
+  margin-top: 25px;
+}
+
+.rr b {
+  display: block;
+  margin-top: 8px;
+}
+
+footer {
+  text-align: center;
+  color: #888;
+  font-size: 11px;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+
+  header {
+    padding: 18px;
+  }
+
+  main {
+    padding: 12px;
+  }
+
+  .price h2 {
+    font-size: 32px;
+  }
+
+  .chart {
+    height: 250px;
+  }
+
+}
