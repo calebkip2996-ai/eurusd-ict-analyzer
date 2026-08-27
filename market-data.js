@@ -161,4 +161,4 @@ async function loadEURUSD() {
 
   }
 
-}
+} 
